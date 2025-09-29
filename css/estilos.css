@@ -31,7 +31,8 @@ body{
 }
 .mensaje a{
     text-decoration: none;
-    background-color: rgb(15, 123, 132);
+    /* background-color: rgb(15, 123, 132); */
+    background-color: blue;
     color:white;
     padding:14px 29px;
     border-radius: 5px;
