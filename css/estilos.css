@@ -21,7 +21,8 @@ body{
 }
 .mensaje h3{
     font-size: 50px;
-    color:rgb(68, 157, 165);
+    /* color:rgb(68, 157, 165); */
+    color:white;
 }
 .mensaje p{
     padding-bottom: 54px;
