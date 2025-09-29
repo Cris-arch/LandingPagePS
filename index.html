@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/estilos.css">
+    <title>Document</title>
+    <script>
+        function cargar(){
+            const img=document.querySelector('.img');
+            img.classList.add('img_transition');
+            
+            const mensaje=document.querySelector('.mensaje');
+            mensaje.classList.add('mensaje_transition');
+        }
+
+    </script>
+</head>
+<body onload="cargar()">
+    <div class="mensaje">
+            <h3>Play Station Network podría tener una excelente experiencia en jugar tu juego favorito</h3>
+            <p>Enhorabuena, Play Station Network ofrece experiencia única en el mundo de los videojuegos</p>
+            <a href="#">Empezar</a>
+    </div>
+
+    <img class="img" src="imagenes/logo.png" alt="">
+   
+</body>
+</html>
